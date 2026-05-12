@@ -1,0 +1,26 @@
+{
+  "name": "diplom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.1.1"
+  },
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "chart.js": "^4.5.1",
+    "fs-extra": "^11.3.4",
+    "katex": "^0.16.45",
+    "math.js": "^1.1.46",
+    "mathjs": "^15.2.0",
+    "ml-matrix": "^6.12.2",
+    "numeric": "^1.2.6"
+  }
+}

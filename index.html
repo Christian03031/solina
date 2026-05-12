@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solina</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+</head>
+
+<body>
+    
+    <div id="canva">
+        <h1>Linear Equation's System Solver</h1>
+        <h4>Equation's system input:</h4>
+        <p>Select the matrix and vector input type:</p>
+        <div id="select-container"></div>
+        <div id="input-container"></div>
+        <button id="convertBtn">Set input</button>
+        <pre id="output"></pre>
+        <div id="selection">
+            <div id="method-container"></div>
+            <div id="method-btn"></div>
+        </div>
+
+        <div id="result"></div>
+        <div id="steps-container"></div>
+    </div>
+
+</body>
+
+<script type="module" src="ui_logic.js"></script>
+
+</html>
